@@ -1,0 +1,132 @@
+:root {
+  /* Font family */
+  --primaryFont: "Lexend Deca",
+    sans-serif;
+  --secFont: "Big Shoulders",
+    sans-serif;
+
+  /* ### Primary */
+
+  --gold500: hsl(31, 77%, 52%);
+  --cyan800: hsl(184, 100%, 22%);
+  --green950: hsl(179, 100%, 13%);
+
+  /* ### Neutral */
+
+  /* (paragraphs) */
+  --transparentWhite: hsla(0, 0%, 100%, 0.75);
+  /* (background, headings, buttons) */
+  --gray100: hsl(0, 0%, 95%);
+}
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--gray100);
+  display: grid;
+  place-content: center;
+  min-height: 100vh;
+}
+
+.main_card {
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  place-content: center;
+}
+
+.segment_1,
+.segment_2,
+.segment_3 {
+  height: auto;
+}
+
+.segment_1 {
+  background-color: var(--gold500);
+  padding: 3rem;
+  border-radius: 1rem 0 0 1rem;
+}
+
+.segment_2 {
+  background-color: var(--cyan800);
+  padding: 3rem;
+}
+
+.segment_3 {
+  background-color: var(--green950);
+  padding: 3rem;
+  border-radius: 0 1rem 1rem 0;
+}
+
+.segment_1 img,
+.segment_2 img,
+.segment_3 img {
+  margin-bottom: 2.5rem;
+}
+
+.segment_1 h1,
+.segment_2 h1,
+.segment_3 h1 {
+  color: var(--gray100);
+  font-family: var(--secFont);
+  font-size: 3.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.segment_1 p,
+.segment_2 p,
+.segment_3 p {
+  color: var(--transparentWhite);
+  margin-bottom: 5.4rem;
+  font-size: 15px;
+}
+
+.segment_1 button,
+.segment_2 button,
+.segment_3 button {
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 2rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Media Query */
+
+@media (max-width:750px) {
+  .main_card {
+    display: grid;
+    grid-template-columns: 1fr;
+    place-content: center;
+    padding: 4rem 2rem;
+  }
+
+  .segment_1 {
+    display: grid;
+    grid-row: 1;
+    border-radius: 1rem 1rem 0 0;
+  }
+
+  .segment_2 {
+    display: grid;
+    grid-row: 2;
+  }
+
+  .segment_3 {
+    display: grid;
+    grid-row: 3;
+    border-radius: 0 0 1rem 1rem ;
+  }
+
+  button{
+    width: fit-content;
+  }
+}
